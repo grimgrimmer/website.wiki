@@ -5,8 +5,8 @@ _italic_
 
 **bold**
 
+google - Unlinked
 www.google.com - Unlinked
-
- - Linked
+[google](www.google.com) - Linked
 
  
