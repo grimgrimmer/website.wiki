@@ -7,8 +7,8 @@ _italic_
 
 google - Unlinked
 
-www.google.com - Unlinked
+www.google.com - autolinked
 
-[google](www.google.com) - Linked
+[Page 2](page2) - Page Linked
 
  
