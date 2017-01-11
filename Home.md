@@ -9,7 +9,7 @@ www.google.com - autolinked
 
 [google](www.google.com) - Weblink
 
-[Images](page2) - Page Linked
+[Images](Page 2) - Page Linked
 
 
 
