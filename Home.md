@@ -2,15 +2,7 @@
 
 ## **Title 2**
 
-### **Title 3**
-
-#### **Title 4**
-
-##### **Title 5**
-
-###### **Title 6**
-
-####### **Title 7**
+### **Title 3** - upto 6 titles
 
 _italic_
 
