@@ -4,4 +4,4 @@
 
 [Video](Page 1)
 
-[Page 2](Page 2)
+[Images](Page 2)
