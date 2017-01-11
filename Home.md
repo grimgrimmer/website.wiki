@@ -5,11 +5,13 @@ _italic_
 
 **bold**
 
-google - Unlinked
-
 www.google.com - autolinked
 
-[Page 2](page2) - Page Linked
+[google](www.google.com) - Weblink
+
+[Images](page2) - Page Linked
+
+
 
 
 
