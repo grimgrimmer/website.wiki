@@ -12,9 +12,9 @@ _italic_
 
 * www.google.com - autolinked
 
-* [google](http://www.google.com) - Weblink
++ [google](http://www.google.com) - Weblink
 
-* [Images](Page 2) - Page Linked
+1 [Images](Page 2) - Page Linked
 
 >blockquote
 > 
