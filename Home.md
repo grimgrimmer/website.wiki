@@ -23,7 +23,7 @@ _italic_
 
 ***
 
-`return shell_exec("echo $input | $markdown_script");`
+`return shell_exec("echo $input | $markdown_script");` - quoted code
 
 
 
