@@ -2,7 +2,9 @@
 
 ## **Title 2**
 
-### **Title 3** - upto 6 titles
+### **Title 3** 
+
+upto 6 titles
 
 _italic_
 
