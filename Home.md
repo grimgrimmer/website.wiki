@@ -7,7 +7,7 @@ _italic_
 
 www.google.com - autolinked
 
-[google](www.google.com) - Weblink
+[google](http://www.google.com) - Weblink
 
 [Images](Page 2) - Page Linked
 
