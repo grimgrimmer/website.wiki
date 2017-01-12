@@ -1,0 +1,5 @@
+# Gif
+
+![](https://github.com/grimgrimmer/website/blob/master/RapidRadixBalthica12s.gif)
+
+![](https://github.com/grimgrimmer/website/blob/master/eqptGif.gif)
