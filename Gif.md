@@ -2,8 +2,7 @@
 
 
 
-![](https://github.com/grimgrimmer/website/blob/master/eqptGif.gif)loop
-
+![]loop(https://github.com/grimgrimmer/website/blob/master/eqptGif.gif)
 ![](https://github.com/grimgrimmer/website/blob/master/RapidRadixBalthica12s.gif)
 
 <img id="gif-2" https://github.com/grimgrimmer/website/blob/master/eqptGif.gif" 
